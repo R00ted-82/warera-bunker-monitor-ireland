@@ -1,12 +1,5 @@
 [
   {
-    "at": "2026-10-30T13:11:59.479073+00:00",
-    "success": true,
-    "total_events": 68,
-    "monitored_events": 1,
-    "regions": 742
-  },
-  {
     "at": "2026-10-30T19:29:24.789545+00:00",
     "success": true,
     "total_events": 42,
@@ -698,6 +691,13 @@
     "success": true,
     "total_events": 145,
     "monitored_events": 6,
+    "regions": 742
+  },
+  {
+    "at": "2026-12-04T11:06:08.800341+00:00",
+    "success": true,
+    "total_events": 114,
+    "monitored_events": 3,
     "regions": 742
   }
 ]
