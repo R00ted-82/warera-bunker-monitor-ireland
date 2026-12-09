@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-11-03T03:30:10.326745+00:00",
-    "success": false,
-    "error": "GET https://warera-proxy.r00ted82.workers.dev/trpc/region.getRegionsObject failed after 3 attempts: HTTP Error 522: <none>",
-    "total_events": 0,
-    "monitored_events": 0,
-    "regions": 0
-  },
-  {
     "at": "2026-11-03T12:04:14.707845+00:00",
     "success": true,
     "total_events": 84,
@@ -698,6 +690,13 @@
     "success": true,
     "total_events": 102,
     "monitored_events": 3,
+    "regions": 742
+  },
+  {
+    "at": "2026-12-09T21:23:33.158232+00:00",
+    "success": true,
+    "total_events": 121,
+    "monitored_events": 4,
     "regions": 742
   }
 ]
